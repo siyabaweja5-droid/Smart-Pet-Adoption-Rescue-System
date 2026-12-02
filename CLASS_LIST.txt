@@ -1,0 +1,34 @@
+Java class inventory
+
+01. src/app/Main.java
+02. src/config/DBConnection.java
+03. src/dao/AdoptionDAO.java
+04. src/dao/DonationDAO.java
+05. src/dao/MedicalRecordDAO.java
+06. src/dao/PetDAO.java
+07. src/dao/RescueDAO.java
+08. src/dao/ShelterDAO.java
+09. src/dao/UserDAO.java
+10. src/exception/InvalidInputException.java
+11. src/menu/AdminMenu.java
+12. src/menu/InputHelper.java
+13. src/menu/MainMenu.java
+14. src/menu/UserMenu.java
+15. src/model/Admin.java
+16. src/model/Adopter.java
+17. src/model/AdoptionRequest.java
+18. src/model/Donation.java
+19. src/model/MedicalRecord.java
+20. src/model/Pet.java
+21. src/model/RescueCase.java
+22. src/model/Shelter.java
+23. src/model/User.java
+24. src/service/AdoptionService.java
+25. src/service/AuthService.java
+26. src/service/DonationService.java
+27. src/service/PetService.java
+28. src/service/ReportService.java
+29. src/service/RescueService.java
+30. src/util/ValidationUtil.java
+
+Total: 30 Java source files
